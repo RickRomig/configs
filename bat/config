@@ -1,18 +1,21 @@
 # Set the theme
 --theme="Coldark-Dark"
 
-# Show line numbers, Git modifications and file header (but no grid)
+# Show line numbers, Git modifications and file header
 --style="numbers,changes,header,grid"
 
 # Set tabs to 4 spaces
 --tabs 4
+
+# word wrap option - *auto*, never, character, word
+--wrap=word
 
 # Use italic text on the terminal (not supported on all terminals)
 # --italic-text=always
 
 # Add mouse scrolling support in less (does not work with older
 # versions of "less")
-# --pager="less -FR"
+--pager="less -FR"
 
 # paging option - *auto*, always, never
 --paging=always
