@@ -1,5 +1,6 @@
 # aliases
 # updated 25 Oct 2026
+alias batterup='iru-bat -u'	# update bat
 alias bp='bat -p'	# bat plain style without line numbers
 alias bpp='bat -pp'	# bat plain style without line numbers or paging like cat
 alias chkcmd="type -t"	# Check if a command is alias, builtin, or file
@@ -53,6 +54,7 @@ alias mcbash="$EDITOR $HOME/.bashrc && source $HOME/.bashrc"	# Edit .bashrc and 
 alias mem5="ps auxf | sort -nr -k 4 | head -5"	# top 5 processes in memory
 alias motd='shuf -n 1 ~/.local/share/doc/leave.txt'	# display a random line from leave.txt file
 alias move='mv -iv'	# interactive, verbose move
+alias mu='iru-micro -u'	# update micro
 alias myip=" awk '{print $1}' < <(hostname -I); curl -s ifconfig.me && echo ' '"	# display local & public IP addresses
 alias nanoalias="nano $HOME/.bash_aliases && source $HOME/.bash_aliases"	# Edit .bash_aliases with nano and source on exit
 alias path='sed "s,:,\n,g" <<< $PATH'	# show current exectuble paths
