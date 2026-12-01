@@ -17,6 +17,7 @@ At least I'm housebroken!
 At least it wasn't a string of pussy jokes.
 At the end of the day, Linux is not for people who can’t be bothered even to do the minimum. ~ Daniel Allington
 Avoiding complexity reduces bugs. ~ Linus Torvalds
+Before software can be reusable it first has to be usable. ~ Ralph Johnson
 Better that I devote myself to studying the other great mystery of the universe...women.
 Bite my shiny metal ass!
 Blessed are the cheesemakers.
