@@ -1,6 +1,7 @@
 # aliases
-# updated 25 Oct 2026
+# updated 06 Dec 2026
 alias batterup='iru-bat -u'	# update bat
+alias bb='bat -b'	# bat with line numbers on non-blank lines
 alias bp='bat -p'	# bat plain style without line numbers
 alias bpp='bat -pp'	# bat plain style without line numbers or paging like cat
 alias chkcmd="type -t"	# Check if a command is alias, builtin, or file
@@ -27,7 +28,7 @@ alias du='du -h'
 alias fcd='cd "./$(fzf < <(find -maxdepth 1 -type d))"'	# use fzf to cd to a directory
 alias ff='clear;fastfetch;shuf -n 1 ~/.local/share/doc/leave.txt'
 alias findwifi="sed '/SSID/d;/^--/d' < <(nmcli -f SSID,SECURITY,SIGNAL,BARS dev wifi)"	# Dectect Wi-Fi networks
-alias fixjpeg="find ~/Pictures -type f -name "*.jpeg" -exec rename -v 's/.jpeg$/.jpg/i' {} \;"	# change .jpeg to .jpt in Pictures directory
+alias fixjpeg="find ~/Pictures -type f -name "*.jpeg" -exec rename -v 's/.jpeg$/.jpg/i' {} \;"	# change .jpeg to .jpg in Pictures directory
 alias freshclam='sudo freshclam'	# update clamAV signatures
 alias freshenup='~/bin/iru-fresh-editor -u'	# update Fresh Editor
 alias free='free -h'	# Memory status
@@ -49,7 +50,7 @@ alias list-tar="tar tvf"	# list contents of a tar archive
 alias list-zip="unzip -l"	# list contents of a zip archive
 alias lsmount="column -t < <(mount)"	# show mounted file systems in column format
 alias m='micro'	# launch micro
-alias mcalias="$EDITOR $HOME/.bash_aliases && source $HOME/.bash_aliases"	# Edit .bash_aliases with micro and source on exit
+alias mcalias="$EDITOR $HOME/.bash_aliases && source $HOME/.bash_aliases"	# Edit .bash_aliases & source on exit
 alias mcbash="$EDITOR $HOME/.bashrc && source $HOME/.bashrc"	# Edit .bashrc and source on exit
 alias mem5="ps auxf | sort -nr -k 4 | head -5"	# top 5 processes in memory
 alias motd='shuf -n 1 ~/.local/share/doc/leave.txt'	# display a random line from leave.txt file
